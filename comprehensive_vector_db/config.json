@@ -1,0 +1,7 @@
+{
+  "model_name": "BAAI/bge-small-zh-v1.5",
+  "dimension": 512,
+  "total_vectors": 10700,
+  "index_type": "IndexFlatIP",
+  "created_time": "2025-10-28 14:28:30"
+}

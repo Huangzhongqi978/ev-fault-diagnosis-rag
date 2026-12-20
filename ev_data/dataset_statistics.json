@@ -1,0 +1,35 @@
+{
+  "dataset_info": {
+    "total_cases": 5000,
+    "total_qa_pairs": 70000,
+    "generation_time": "2025-10-27T21:59:06.713482"
+  },
+  "category_distribution": {
+    "车身外观": 1996,
+    "电控系统": 879,
+    "电机系统": 867,
+    "电池系统": 888,
+    "内饰系统": 370
+  },
+  "brand_distribution": {
+    "哪吒": 617,
+    "蔚来": 613,
+    "特斯拉": 612,
+    "零跑": 618,
+    "威马": 628,
+    "小鹏": 634,
+    "比亚迪": 638,
+    "理想": 640
+  },
+  "severity_distribution": {
+    "严重": 1247,
+    "低": 1256,
+    "高": 1266,
+    "中": 1231
+  },
+  "fault_type_distribution": {
+    "comprehensive": 1743,
+    "system": 1603,
+    "appearance": 1654
+  }
+}
